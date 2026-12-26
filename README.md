@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Hithesh S Gowda
 
-<!--
-**hitheshs20057-prog/hitheshs20057-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical and Electronics Engineering student in Bengaluru (B.E., class of 2027). I build robots and embedded systems.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Robotics:** ROS 2 Jazzy, Gazebo, MoveIt 2, LiDAR, SLAM
+- **Embedded:** ESP32, ESP32-CAM, Raspberry Pi, sensors and motor control
+- **Software:** Python, OpenCV, Flask
+- **Design:** SolidWorks
+
+## Projects
+
+- **ESP32-CAM Shape Detection:** live shape detection on a Wi-Fi camera stream, with a web dashboard
+- **Six-axis robotic arm (in progress):** simulated work cell in ROS 2, with motion planning in MoveIt 2 and RViz
+- **AXZOR factory simulation (in progress):** factory layout and machining cells in Gazebo
+- **Warehouse robot simulation (in progress):** ROS 2 Jazzy and Gazebo
+- **LiDAR SLAM mapping (in progress):** RPLidar A8 and ROS 2
+
+## Recognition (2026)
+
+- Best Paper Award, ICRRCE-2026 (IoT & Robotics track)
+- 1st place: Protatva-26, Tech Habba Ideathon, Think Tank '26
+- 2nd place: Innovex-2026, Samarthya 2026, ACSTRONICS 2K26
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/hithesh-s-b16795414)
