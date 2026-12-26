@@ -12,11 +12,14 @@ Electrical and Electronics Engineering student in Bengaluru (B.E., class of 2027
 ## Projects
 
 - **Humanoid and therapy robots:** research, development and proof of concept completed for a few robots, with a hardware prototype ready
-- **ESP32-CAM Shape Detection:** live shape detection on a Wi-Fi camera stream, with a web dashboard
+- **[ESP32-CAM Shape Detection](https://github.com/hitheshs20057-prog/esp32-cam-shape-detection):** live shape detection on a Wi-Fi camera stream, with a web dashboard
 - **Six-axis robotic arm (in progress):** simulated work cell in ROS 2, with motion planning in MoveIt 2 and RViz
 - **AXZOR factory simulation (in progress):** factory layout and machining cells in Gazebo
 - **Warehouse robot simulation (in progress):** ROS 2 Jazzy and Gazebo
 - **LiDAR SLAM mapping (in progress):** RPLidar A8 and ROS 2
+- **Intelli Plug:** energy monitoring that reduces phantom loads, with a research publication
+
+[See all my engineering projects](https://github.com/hitheshs20057-prog/engineering-projects)
 
 ## Recognition (2026)
 
