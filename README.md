@@ -11,6 +11,7 @@ Electrical and Electronics Engineering student in Bengaluru (B.E., class of 2027
 
 ## Projects
 
+- **Humanoid and therapy robots:** research, development and proof of concept completed for a few robots, with a hardware prototype ready
 - **ESP32-CAM Shape Detection:** live shape detection on a Wi-Fi camera stream, with a web dashboard
 - **Six-axis robotic arm (in progress):** simulated work cell in ROS 2, with motion planning in MoveIt 2 and RViz
 - **AXZOR factory simulation (in progress):** factory layout and machining cells in Gazebo
